@@ -1,0 +1,648 @@
+{
+  "name": "dual-code",
+  "displayName": "Dual Code - AI Development Assistant",
+  "description": "Revolutionary three-AI collaborative development environment combining GPT-5, Claude Code, and GPT-5 Codex",
+  "version": "1.0.0",
+  "publisher": "AlienNova",
+  "author": {
+    "name": "Kimal Honour Djam",
+    "email": "contact@aliennova.com",
+    "url": "https://aliennova.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/kimhons/dual-code-extension",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kimhons/dual-code-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kimhons/dual-code-extension/issues"
+  },
+  "engines": {
+    "vscode": "^1.80.0",
+    "node": ">=16.0.0"
+  },
+  "categories": [
+    "AI",
+    "Programming Languages",
+    "Machine Learning",
+    "Other"
+  ],
+  "keywords": [
+    "ai",
+    "gpt-5",
+    "claude",
+    "codex",
+    "code-generation",
+    "development",
+    "assistant",
+    "collaboration",
+    "automation",
+    "productivity"
+  ],
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#1e1e1e",
+    "theme": "dark"
+  },
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "dualCode.showDashboard",
+        "title": "Show Dashboard",
+        "category": "Dual Code",
+        "icon": "$(dashboard)"
+      },
+      {
+        "command": "dualCode.startChat",
+        "title": "Start AI Chat",
+        "category": "Dual Code",
+        "icon": "$(comment-discussion)"
+      },
+      {
+        "command": "dualCode.switchAIMode",
+        "title": "Switch AI Mode",
+        "category": "Dual Code",
+        "icon": "$(arrow-swap)"
+      },
+      {
+        "command": "dualCode.analyzeProject",
+        "title": "Analyze Project",
+        "category": "Dual Code",
+        "icon": "$(search)"
+      },
+      {
+        "command": "dualCode.quickQualityCheck",
+        "title": "Quick Quality Check",
+        "category": "Dual Code",
+        "icon": "$(check)"
+      },
+      {
+        "command": "dualCode.performanceAnalysis",
+        "title": "Performance Analysis",
+        "category": "Dual Code",
+        "icon": "$(pulse)"
+      },
+      {
+        "command": "dualCode.securityScan",
+        "title": "Security Scan",
+        "category": "Dual Code",
+        "icon": "$(shield)"
+      },
+      {
+        "command": "dualCode.enhanceSelection",
+        "title": "Enhance Selection",
+        "category": "Dual Code",
+        "icon": "$(wand)"
+      },
+      {
+        "command": "dualCode.implementFeature",
+        "title": "Implement Feature",
+        "category": "Dual Code",
+        "icon": "$(add)"
+      },
+      {
+        "command": "dualCode.refactorCode",
+        "title": "Refactor Code",
+        "category": "Dual Code",
+        "icon": "$(symbol-structure)"
+      },
+      {
+        "command": "dualCode.generateTests",
+        "title": "Generate Tests",
+        "category": "Dual Code",
+        "icon": "$(beaker)"
+      },
+      {
+        "command": "dualCode.optimizePerformance",
+        "title": "Optimize Performance",
+        "category": "Dual Code",
+        "icon": "$(rocket)"
+      },
+      {
+        "command": "dualCode.setupCICD",
+        "title": "Setup CI/CD",
+        "category": "Dual Code",
+        "icon": "$(gear)"
+      },
+      {
+        "command": "dualCode.architecturalDesign",
+        "title": "Architectural Design",
+        "category": "Dual Code",
+        "icon": "$(organization)"
+      },
+      {
+        "command": "dualCode.codeReview",
+        "title": "AI Code Review",
+        "category": "Dual Code",
+        "icon": "$(eye)"
+      },
+      {
+        "command": "dualCode.debugAssist",
+        "title": "Debug Assist",
+        "category": "Dual Code",
+        "icon": "$(bug)"
+      },
+      {
+        "command": "dualCode.documentCode",
+        "title": "Document Code",
+        "category": "Dual Code",
+        "icon": "$(book)"
+      },
+      {
+        "command": "dualCode.migrateArchitecture",
+        "title": "Migrate Architecture",
+        "category": "Dual Code",
+        "icon": "$(arrow-right)"
+      },
+      {
+        "command": "dualCode.updateDependencies",
+        "title": "Update Dependencies",
+        "category": "Dual Code",
+        "icon": "$(package)"
+      },
+      {
+        "command": "dualCode.createWorkflow",
+        "title": "Create Workflow",
+        "category": "Dual Code",
+        "icon": "$(workflow)"
+      },
+      {
+        "command": "dualCode.collaborativeMode",
+        "title": "Enable Collaborative Mode",
+        "category": "Dual Code",
+        "icon": "$(organization)"
+      },
+      {
+        "command": "dualCode.contextManagement",
+        "title": "Manage Context",
+        "category": "Dual Code",
+        "icon": "$(layers)"
+      },
+      {
+        "command": "dualCode.aiMetrics",
+        "title": "AI Metrics",
+        "category": "Dual Code",
+        "icon": "$(graph)"
+      },
+      {
+        "command": "dualCode.exportResults",
+        "title": "Export Results",
+        "category": "Dual Code",
+        "icon": "$(export)"
+      },
+      {
+        "command": "dualCode.settings",
+        "title": "Settings",
+        "category": "Dual Code",
+        "icon": "$(settings-gear)"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "dualCode.showDashboard",
+        "key": "ctrl+shift+d",
+        "mac": "cmd+shift+d",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "dualCode.startChat",
+        "key": "ctrl+shift+h",
+        "mac": "cmd+shift+h"
+      },
+      {
+        "command": "dualCode.switchAIMode",
+        "key": "ctrl+shift+a",
+        "mac": "cmd+shift+a"
+      },
+      {
+        "command": "dualCode.quickQualityCheck",
+        "key": "ctrl+shift+q",
+        "mac": "cmd+shift+q",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "dualCode.performanceAnalysis",
+        "key": "ctrl+shift+p",
+        "mac": "cmd+shift+p",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "dualCode.analyzeProject",
+        "key": "ctrl+shift+alt+a",
+        "mac": "cmd+shift+alt+a"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "submenu": "dualCode.contextMenu",
+          "group": "dualCode",
+          "when": "editorTextFocus"
+        }
+      ],
+      "dualCode.contextMenu": [
+        {
+          "command": "dualCode.enhanceSelection",
+          "group": "enhance"
+        },
+        {
+          "command": "dualCode.refactorCode",
+          "group": "enhance"
+        },
+        {
+          "command": "dualCode.generateTests",
+          "group": "enhance"
+        },
+        {
+          "command": "dualCode.documentCode",
+          "group": "enhance"
+        },
+        {
+          "command": "dualCode.codeReview",
+          "group": "review"
+        },
+        {
+          "command": "dualCode.securityScan",
+          "group": "review"
+        },
+        {
+          "command": "dualCode.optimizePerformance",
+          "group": "optimize"
+        },
+        {
+          "command": "dualCode.debugAssist",
+          "group": "debug"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "dualCode.showDashboard",
+          "when": "view == dualCode.dashboard",
+          "group": "navigation"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "dualCode.enhanceSelection",
+          "when": "editorHasSelection"
+        }
+      ]
+    },
+    "submenus": [
+      {
+        "id": "dualCode.contextMenu",
+        "label": "Dual Code"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "dualCode.dashboard",
+          "name": "Dual Code Dashboard",
+          "when": "dualCode.activated"
+        },
+        {
+          "id": "dualCode.aiActivity",
+          "name": "AI Activity",
+          "when": "dualCode.activated"
+        },
+        {
+          "id": "dualCode.contextManager",
+          "name": "Context Manager",
+          "when": "dualCode.activated"
+        }
+      ]
+    },
+    "viewsWelcome": [
+      {
+        "view": "dualCode.dashboard",
+        "contents": "Welcome to Dual Code!\n\n[Analyze Project](command:dualCode.analyzeProject)\n\n[Start AI Chat](command:dualCode.startChat)\n\n[Open Settings](command:dualCode.settings)"
+      }
+    ],
+    "configuration": {
+      "title": "Dual Code",
+      "properties": {
+        "dualCode.openaiApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "OpenAI API key for GPT-5 and GPT-5 Codex",
+          "scope": "application"
+        },
+        "dualCode.anthropicApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "Anthropic API key for Claude Code integration",
+          "scope": "application"
+        },
+        "dualCode.enableContextManagement": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable intelligent context management for large codebases"
+        },
+        "dualCode.maxContextSize": {
+          "type": "number",
+          "default": 200000,
+          "description": "Maximum context size in tokens for AI processing"
+        },
+        "dualCode.defaultAIMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "gpt5",
+            "claude",
+            "codex",
+            "collaboration"
+          ],
+          "default": "auto",
+          "description": "Default AI mode for task routing"
+        },
+        "dualCode.aiCollaboration.enableAutoRouting": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically route tasks to the optimal AI"
+        },
+        "dualCode.aiCollaboration.collaborationMode": {
+          "type": "string",
+          "enum": [
+            "sequential",
+            "parallel",
+            "intelligent"
+          ],
+          "default": "intelligent",
+          "description": "AI collaboration execution mode"
+        },
+        "dualCode.aiCollaboration.confidenceThreshold": {
+          "type": "number",
+          "default": 0.8,
+          "minimum": 0.1,
+          "maximum": 1,
+          "description": "Minimum confidence threshold for AI responses"
+        },
+        "dualCode.aiCollaboration.enableCrossValidation": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable cross-validation between AI systems"
+        },
+        "dualCode.contextManagement.chunkingStrategy": {
+          "type": "string",
+          "enum": [
+            "hierarchical",
+            "semantic",
+            "hybrid"
+          ],
+          "default": "hierarchical",
+          "description": "Strategy for chunking large codebases"
+        },
+        "dualCode.contextManagement.relevanceThreshold": {
+          "type": "number",
+          "default": 0.7,
+          "minimum": 0.1,
+          "maximum": 1,
+          "description": "Minimum relevance score for context inclusion"
+        },
+        "dualCode.contextManagement.persistentContext": {
+          "type": "boolean",
+          "default": true,
+          "description": "Persist context across VS Code sessions"
+        },
+        "dualCode.contextManagement.autoOptimization": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically optimize context for better performance"
+        },
+        "dualCode.automation.enableAutoTesting": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically generate and run tests for generated code"
+        },
+        "dualCode.automation.enableAutoDeployment": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable automatic deployment workflows"
+        },
+        "dualCode.automation.enablePerformanceMonitoring": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable automatic performance monitoring"
+        },
+        "dualCode.automation.enableSecurityScanning": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable automatic security scanning"
+        },
+        "dualCode.automation.requireApproval": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "deployment",
+              "security-fixes",
+              "architecture-changes",
+              "dependency-updates"
+            ]
+          },
+          "default": [
+            "deployment",
+            "security-fixes"
+          ],
+          "description": "Operations that require manual approval"
+        },
+        "dualCode.ui.theme": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "light",
+            "dark"
+          ],
+          "default": "auto",
+          "description": "UI theme for Dual Code components"
+        },
+        "dualCode.ui.showNotifications": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show notifications for AI operations"
+        },
+        "dualCode.ui.enableAnimations": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable UI animations and transitions"
+        },
+        "dualCode.performance.enableCaching": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable caching for improved performance"
+        },
+        "dualCode.performance.maxCacheSize": {
+          "type": "number",
+          "default": 100,
+          "description": "Maximum cache size in MB"
+        },
+        "dualCode.performance.enableParallelProcessing": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable parallel processing for AI operations"
+        },
+        "dualCode.security.enableDataEncryption": {
+          "type": "boolean",
+          "default": true,
+          "description": "Encrypt sensitive data and API keys"
+        },
+        "dualCode.security.dataRetentionDays": {
+          "type": "number",
+          "default": 30,
+          "description": "Number of days to retain AI interaction data"
+        },
+        "dualCode.security.enableAuditLogging": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable audit logging for compliance"
+        },
+        "dualCode.debug.enableVerboseLogging": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable verbose logging for debugging"
+        },
+        "dualCode.debug.logLevel": {
+          "type": "string",
+          "enum": [
+            "error",
+            "warn",
+            "info",
+            "debug"
+          ],
+          "default": "info",
+          "description": "Logging level for debug output"
+        }
+      }
+    },
+    "languages": [
+      {
+        "id": "dualcode-chat",
+        "aliases": [
+          "Dual Code Chat"
+        ],
+        "extensions": [
+          ".dualcode"
+        ]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "dualcode-chat",
+        "scopeName": "source.dualcode-chat",
+        "path": "./syntaxes/dualcode-chat.tmGrammar.json"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "npm run compile",
+    "compile-web": "webpack",
+    "watch-web": "webpack --watch",
+    "package-web": "webpack --mode production --devtool hidden-source-map",
+    "pretest": "npm run compile && npm run lint",
+    "test": "node ./out/test/runTest.js",
+    "test:unit": "mocha --require ts-node/register src/test/suite/*.test.ts",
+    "test:coverage": "nyc npm run test",
+    "lint": "eslint src --ext ts",
+    "lint:fix": "eslint src --ext ts --fix",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "format:check": "prettier --check \"src/**/*.ts\"",
+    "build": "npm run compile && npm run package",
+    "build:dev": "npm run compile",
+    "build:prod": "npm run package",
+    "clean": "rimraf dist out",
+    "rebuild": "npm run clean && npm run build",
+    "vsix": "vsce package",
+    "publish": "vsce publish",
+    "publish:pre": "vsce publish --pre-release",
+    "ci": "npm run lint && npm run test && npm run package",
+    "dev": "npm run watch",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^18.0.0",
+    "@types/sinon": "^17.0.4",
+    "@types/vscode": "^1.80.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "@vscode/test-electron": "^2.5.2",
+    "@vscode/vsce": "^2.32.0",
+    "chai": "^4.3.0",
+    "eslint": "^8.45.0",
+    "eslint-config-prettier": "^8.8.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "glob": "^11.0.3",
+    "husky": "^8.0.3",
+    "lint-staged": "^13.2.0",
+    "mocha": "^10.8.2",
+    "nyc": "^15.1.0",
+    "prettier": "^3.6.2",
+    "rimraf": "^5.0.10",
+    "sinon": "^21.0.0",
+    "ts-loader": "^9.5.2",
+    "ts-node": "^10.9.2",
+    "typedoc": "^0.24.8",
+    "typescript": "^5.1.0",
+    "webpack": "^5.101.0",
+    "webpack-cli": "^6.0.1"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.9.0",
+    "axios": "^1.5.0",
+    "bcryptjs": "^2.4.3",
+    "chokidar": "^3.5.0",
+    "diff": "^5.1.0",
+    "dotenv": "^16.3.0",
+    "fast-xml-parser": "^4.2.0",
+    "highlight.js": "^11.8.0",
+    "jsonwebtoken": "^9.0.0",
+    "lodash": "^4.17.21",
+    "marked": "^5.1.0",
+    "mime-types": "^2.1.35",
+    "minimatch": "^9.0.0",
+    "node-cache": "^5.1.2",
+    "openai": "^4.20.0",
+    "semver": "^7.5.0",
+    "uuid": "^9.0.0",
+    "winston": "^3.10.0",
+    "ws": "^8.13.0",
+    "yaml": "^2.3.0"
+  },
+  "lint-staged": {
+    "*.ts": [
+      "eslint --fix",
+      "prettier --write"
+    ]
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged",
+      "pre-push": "npm run test"
+    }
+  },
+  "extensionDependencies": [],
+  "badges": [
+    {
+      "url": "https://img.shields.io/badge/AI-Powered-blue.svg",
+      "href": "https://aliennova.com",
+      "description": "AI-Powered Development"
+    },
+    {
+      "url": "https://img.shields.io/badge/Three--AI-Collaboration-green.svg",
+      "href": "https://github.com/kimhons/dual-code-extension",
+      "description": "Three-AI Collaboration"
+    }
+  ],
+  "sponsor": {
+    "url": "https://github.com/sponsors/kimhons"
+  }
+}

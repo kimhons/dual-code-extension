@@ -1,0 +1,71 @@
+MIT License with Attribution Requirements
+
+Copyright (c) 2025 AlienNova, Kimal Honour Djam
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+ATTRIBUTION REQUIREMENTS:
+When redistributing, modifying, or using this software in any form, you must:
+
+1. Include the original copyright notice and this permission notice in all
+   copies or substantial portions of the Software.
+
+2. Credit AlienNova and Kimal Honour Djam as the original creators in any
+   documentation, about pages, or credits sections of derivative works.
+
+3. Provide a link to the original repository:
+   https://github.com/kimhons/dual-code-extension
+
+4. If you modify the Software, clearly indicate what changes were made to
+   the original code and when those changes were made.
+
+5. Commercial redistribution must include prominent attribution to AlienNova
+   in marketing materials and product documentation.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+ADDITIONAL TERMS:
+
+TRADEMARK NOTICE:
+"Dual Code", "AlienNova", and associated logos are trademarks of AlienNova.
+Use of these trademarks requires explicit written permission from AlienNova.
+
+THIRD-PARTY SERVICES:
+This software integrates with third-party AI services (OpenAI, Anthropic).
+Users are responsible for complying with the terms of service of these
+third-party providers and for any costs associated with API usage.
+
+DATA PRIVACY:
+This software processes code and text data through third-party AI APIs.
+Users are responsible for ensuring compliance with applicable data protection
+laws and regulations when using this software with sensitive or proprietary code.
+
+SUPPORT AND WARRANTY DISCLAIMER:
+While AlienNova provides community support and documentation, there is no
+guarantee of support, maintenance, or updates. The software is provided
+"as-is" without any warranty of fitness for a particular purpose.
+
+For questions about licensing, attribution requirements, or commercial use,
+contact: legal@aliennova.com
+
+---
+
+AlienNova
+Website: https://aliennova.com
+Email: contact@aliennova.com
+GitHub: https://github.com/kimhons
+
